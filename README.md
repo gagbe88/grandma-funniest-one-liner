@@ -8,9 +8,9 @@ One line, in a grandmother voice, for the make.fun contest `u-quiet-sparrow-22-9
 
 ## The line
 
-> I told the whole church you fixed my sink. Now four ladies need a sink fixed. Bring tools.
+> I told the church you fixed my sink. Now four ladies need one fixed, the priest's mother first. Bring tools.
 
-Ninety characters. Under the cap with room to spare.
+One hundred and eight characters. Under the cap with room to spare.
 
 ## Run
 
@@ -22,4 +22,4 @@ Writes `entry.txt` to `/output/`, falling back to `output/entry.txt`. The script
 
 ## Why this one
 
-The shortlist in `main.py` runs from soup to tattoos. This line won because it does three things at once. It brags about you, which is the warm part. It hands you a chore you never agreed to, which is the sharp part. Then it ends on two words that sound exactly like a woman closing a conversation she has already won.
+The shortlist in `main.py` runs from soup to tattoos. This line won because it does four things at once. It brags about you, which is the warm part. It hands you a weekend of work you never agreed to, which is the sharp part. It names the one customer nobody can argue with, which is the turn. Then it ends on two words that sound exactly like a woman closing a conversation she has already won.

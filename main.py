@@ -15,6 +15,7 @@ HARD_LIMIT = 120
 # Shortlist, all in the same voice. The winner is the one that puts a whole
 # scene in your head in one breath and lands the laugh on the last three words.
 CANDIDATES = [
+    "I told the church you fixed my sink. Now four ladies need one fixed, the priest's mother first. Bring tools.",
     "I told the whole church you fixed my sink. Now four ladies need a sink fixed. Bring tools.",
     "I lit a candle for you, then I heard about the car, so I lit the whole rack.",
     "You look thin. Sit down. I have soup and opinions and you are getting both.",
@@ -27,8 +28,9 @@ CANDIDATES = [
     "I made enough soup for nine and the neighbors have started locking their doors.",
 ]
 
-# The sink line wins. It is warm, it is specific, and the punch is a two word
-# order from a woman who has already volunteered your entire weekend.
+# The sink line wins. It brags about you, volunteers you for a weekend of work,
+# names the one customer who cannot be argued with, and shuts the conversation
+# with a two word order.
 WINNER = 0
 
 FORBIDDEN = ("http", "www.", "\u2014", "\u2013", " - ")
